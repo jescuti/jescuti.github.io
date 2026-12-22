@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lexend:wght@100..900&family=Unica+One&display=swap" rel="stylesheet">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Juliana Escuti</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style-projects.css">
+        <link rel="icon" href="https://em-content.zobj.net/source/apple/51/tropical-fish_1f420.png">
+    </head>
+    <body>
+        <!--Interactive sticky header-->
+        <nav>
+            <div class="nav_content">
+                <div class="logo">
+                    <h1><a href="index.html">Juliana Escuti</a></h1>
+                </div>
+                <ul class="nav_links">
+                    <li><a href="index.html#intro">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="art.html" >Portfolio</a></li>
+                    <li><a href="index.html#contact-card">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <!--Projects-->
+        <div class="projects-page">
+            <!--Sidebar: stays put while the projects scroll-->
+            <aside class="project-sidebar">
+                <h6>Current</h6>
+                <a href="#bugs-framework">Bugs Framework</a>
+                <a href="#jaytracer">JayTracer</a>
+                <a href="#jdog">Jdog</a>
+                <h6>Past</h6>
+                <a href="#olavr">OLaVR</a>
+                <a href="#deepplant">DeepPlant</a>
+                <a href="#fragments">Fragments in Process</a>
+                <a href="#character-animation">Character Animation</a>
+                <a href="#whale-shark">Whale Shark</a>
+            </aside>
+
+            <div class="project-content">
+            <h3>Current Projects</h3>
+            <section class="project" id="bugs-framework">
+                <h4>Bugs Framework</h4>
+                <h5>The Periodic Table of Bugs</h5>
+                <a href="https://pages.nist.gov/BF/">Learn more!</a>
+            </section>
+
+            <section class="project" id="jaytracer">
+                <h4>JayTracer</h4>
+                <h5>A custom rendering engine built from the ground up in C++ with OpenGL</h5>
+                <p>Features an octree data structure for optimization. Supports recursive
+                    reflection and refraction. Implements mipmapping to avoid aliasing,
+                    using both <a href="https://graphics.stanford.edu/papers/trd/trd.pdf">Ray Differentials</a>
+                    and <a href="https://en.wikipedia.org/wiki/Cone_tracing">Cone Tracing</a>. 
+                </p>
+                <a href="https://github.com/BrownCSCI1230/proj2-jescuti">Click here to see the raytracer!</a>
+                <br>
+                <a href="https://github.com/eliotgeer/mipmages">Click here to see the realtime version! (Now with portals!)</a>
+                <div class="container">
+                    <div class="image-container">
+                        <img src="Slider/wizard.png" width="1024" height="768" alt="wizard with portals">
+                        <img src="Slider/mesh_test_dragon.png" width="1024" height="768" alt="dragon 3D model">
+                        <img src="Slider/sphere4.png" width="1024" height="768" alt="recursive levels of spheres">
+                        <img src="Slider/refract2.png" width="1024" height="768" alt="spheres with refraction">
+                        <img src="Slider/mirror_primitives_4spp_grid_trilinear.png" width="1024" height="768" alt="mipmapping">
+                        <img src="Slider/unit_portal_mesh.png" width="1092" height="818" alt="portals">
+                        <img src="Slider/unit_portal_recursive1.png" width="1092" height="818" alt="blue recursive portals">
+                        <img src="Slider/unit_portal_recursive2.png" width="1092" height="818" alt="orange recursive portals">
+                    </div>
+                    <div class="image-container">
+                        <img src="Slider/wizard.png" width="1024" height="768" alt="wizard with portals">
+                        <img src="Slider/mesh_test_dragon.png" width="1024" height="768" alt="dragon 3D model">
+                        <img src="Slider/sphere4.png" width="1024" height="768" alt="7 levels of spheres">
+                        <img src="Slider/refract2.png" width="1024" height="768" alt="spheres with refraction">
+                        <img src="Slider/mirror_primitives_4spp_grid_trilinear.png" width="1024" height="768" alt="mipmapping">
+                        <img src="Slider/unit_portal_mesh.png" width="1092" height="818" alt="portals">
+                        <img src="Slider/unit_portal_recursive1.png" width="1092" height="818" alt="blue recursive portals">
+                        <img src="Slider/unit_portal_recursive2.png" width="1092" height="818" alt="orange recursive portals">
+                    </div>
+                </div>
+            </section>
+
+            <section class="project" id="jdog">
+                <h4>Jdog</h4>
+                <h5>A Grammar for Safer Visualizations</h5>
+                <a href=#>Learn more!</a>
+                <div class="figure-card logo-card"><img src="jdog_logo.png" width="1000" height="1000" loading="lazy" alt="jdog logo"></div>
+            </section>
+
+            <h3>Past Projects</h3>
+            <section class="project" id="olavr">
+                <h4>OLaVR</h4>
+                <h5>Multivariable CoastWatch Data in VR</h5>
+                <a href="https://github.com/jescuti/OLaVR">GitHub Repo</a>
+                <p>Traditional methods of visualizing multivariate oceanographic data
+                    involve layering data points over a 2D map or comparing two 2D
+                    maps. OLaVR (Oceanographic Layers in Virtual Reality) is a novel
+                    method of visualizing multivariate oceanographic data in 3D. It
+                    uses decals to represent different data sources. User tests were
+                    performed to determine improvements in 
+                    accuracy and decreases in perceptual effort in comparison to CoastWatch.
+                    Check out the <a href="olavr.pdf">results</a> here!
+                </p>
+                <!--each flex number is the picture's width divided by its height, so both pictures in a row end up the same height-->
+                <div class="figure-row">
+                    <figure style="flex: 2.14">
+                        <img src="olavr-figure1.png" width="2922" height="1366" loading="lazy" alt="render with only bathymetric and topographical data">
+                        <figcaption>The minimum amount of data: topography only</figcaption>
+                    </figure>
+                    <figure style="flex: 1.33">
+                        <img src="olavr-figure2.png" width="1220" height="918" loading="lazy" alt="Different varieties of decal">
+                        <figcaption>Various decal shapes</figcaption>
+                    </figure>
+                </div>
+                <div class="figure-row">
+                    <figure style="flex: 2.22">
+                        <img src="olavr-figure3.png" width="2940" height="1324" loading="lazy" alt="Max number of decals">
+                        <figcaption>Maximum number of readable fields</figcaption>
+                    </figure>
+                    <figure style="flex: 1.06">
+                        <img src="olavr-figure4.png" width="376" height="356" loading="lazy" alt="Overhead shot">
+                        <figcaption>The same data from above</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="project" id="deepplant">
+                <h4>DeepPlant</h4>
+                <h5>A Visual Search Tool for Historic Herbarium Collections</h5>
+                <a href="https://github.com/jescuti/deepplant">GitHub Repo</a>
+                <p><a href="https://en.wikipedia.org/wiki/Herbarium">Herbariums</a> are collections of plant samples, some dating
+                    back centuries. They are a permanent record of biodiversity, and their research is crucial for conservation.
+                    Collectors from the 19th century did not always sign their work in a way that is legible or compatible with typical OCR text
+                    recognizers. Skilled Herbarium researchers can recognize a collector by how they write words
+                    and letters. DeepPlant aims to allow researchers to take known handwriting and search
+                    the Herbarium database for similar labels.</p>
+                <div class="figure-card"><img src="deepplant-figure1.png" width="983" height="597" loading="lazy" alt="cartoon of how the model works"></div>
+                <p>The model first segments an herbarium sheet using Meta's SAM to isolate the label. 
+                    Then, those labels are clustered. A user can query the model by uploading an image of a handwriting
+                    sample. They will then get several herbarium sheets which match the given handwriting.
+                </p>
+                <div class="figure-card"><img src="deepplant-figure2.png" width="922" height="694" loading="lazy" alt="cartoon of how the model works"></div>
+            </section>
+
+            <section class="project" id="fragments">
+                <h4>Fragments in Process</h4>
+                <h5>An Immersive Virtual Reality Experience Centered Around the Ignite Series</h5>
+                <a href="https://sites.google.com/brown.edu/fragmentsinprocess/home">Presented by the Brown Arts Institute. Click to learn more!</a>
+                <div class="big-image">
+                    <img src="Lindemann/LindemannInterior.png" width="2940" height="1468" loading="lazy" alt="Lindemann Interior">
+                </div>
+                <table id="lindemann-gallery">
+                    <tbody>
+                        <tr>
+                            <td><img src="Lindemann/LindemannExterior.png" width="2940" height="1472" loading="lazy" alt="Lindemann Exterior"></td>
+                            <td><img src="Lindemann/LindemannStairs.png" width="2940" height="1464" loading="lazy" alt="Lindemann Stairs"></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>I can't take credit for the Lindemann's architectural glory, but the lighting, materials, and rendering in these shots were all me. 
+                    As a creative designer on this project, my job was to elevate Brown University's <a href="https://arts.brown.edu/spaces/lindemann">Lindemann Performing Arts Center</a> into a surreal, liminal space
+                    that could be explored in VR. Turning the real world into the virtual world was not easy. Combining Blender and Unity workflows, I made every polygon count. To make the virtual Lindemann look like its real life
+                    counterpart, I created procedural shaders in Unity that both added to the space's aesthetic appeal and optimized for VR. 
+                </p>
+                <table class="experiments-table">
+                    <tbody>
+                        <tr>
+                            <td><iframe width="560" height="315" src="https://www.youtube.com/embed/Sn5AHOxa2Q8?si=4QSN0iNXnZDZxz_u&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="experiment-visual"></iframe></td>
+                            <td class="experiment-text"><h5>Particle Plants</h5>
+                                <p>The leaves and plants in this video are made using a Unity particle system, but believe it or not, 
+                                so are the sun rays! To mimic real-time raytracing, a rendering process that is pretty but not practical in VR, I 
+                                combined a particle system with layers of shaders. 
+                                </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><iframe width="560" height="315" src="https://www.youtube.com/embed/rYpjGUl4oXs?si=nWrTiwmF7yaywfdw&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="experiment-visual"></iframe></td>
+                            <td class="experiment-text">
+                                <h5>Shader Sea</h5>
+                                <p>Telling the VR processing system to simulate every single drop of water in an ocean would quickly overwhelm it.
+                                    Convincing water is still possible. To trick a flat plane into looking like an ocean, I overlapped displacement maps and 
+                                    applied a highly specular and translucent material. 
+                                </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><img src="Lindemann/EdgeDetection.png" width="2940" height="1650" loading="lazy" alt="Edge detection photo" class="experiment-visual"></td>
+                            <td class="experiment-text">
+                                <h5>Edge Detection Algorithm</h5>
+                                <p>Fragments in Process is a highly experimental endevour, so I wanted to experiment with 
+                                    non-photorealistic looks in VR. This shader, meant to mimic comic book inking, detects differences in an object's color
+                                    or topology, and if a large enough difference is noticed, it marks an outline.
+                                </p>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="project character-animation" id="character-animation">
+                <h4>Character Animation</h4>
+
+                <div class="character-example">
+                    <h5>3D Rigged Character: Teri</h5>
+                    <div>
+                        <div class="renders">
+                            <img src="3D-model-images/teri-render1.png" width="1080" height="1080" loading="lazy" alt="front facing render">
+                            <img src="3D-model-images/teri-render2.png" width="1080" height="1080" loading="lazy" alt="3/4 facing render">
+                            <img src="3D-model-images/teri-render3.png" width="1080" height="1080" loading="lazy" alt="side facing render">
+                            <img src="3D-model-images/teri-render4.png" width="1080" height="1080" loading="lazy" alt="back facing render">
+                        </div>
+                        <div class="wireframe">
+                            <img src="3D-model-images/teri-wireframe.png" width="1080" height="1080" loading="lazy" alt="front facing wireframe">
+                            <img src="3D-model-images/teri-shading1.png" width="1080" height="1080" loading="lazy" alt="3/4 facing wireframe">
+                            <img src="3D-model-images/teri-shading2.png" width="1080" height="1080" loading="lazy" alt="side facing wireframe">
+                        </div>
+                        <div class="table-and-text">
+                            <table class="expression-table">
+                            <tr>
+                                <td><img src="3D-model-images/teri-expression1.png" width="1080" height="1080" loading="lazy" alt="neutral expression"></td>
+                                <td><img src="3D-model-images/teri-expression2.png" width="1080" height="1080" loading="lazy" alt="glad expression"></td>
+                                <td><img src="3D-model-images/teri-expression7.png" width="1080" height="1080" loading="lazy" alt="cross expression"></td>
+                            </tr>
+                            <tr>
+                                <td><img src="3D-model-images/teri-expression4.png" width="1080" height="1080" loading="lazy" alt="indignant expression"></td>
+                                <td><img src="3D-model-images/teri-expression5.png" width="1080" height="1080" loading="lazy" alt="laughing expression"></td>
+                                <td><img src="3D-model-images/teri-expression6.png" width="1080" height="1080" loading="lazy" alt="dissapointed expression"></td>
+                            </tr>
+                            <tr>
+                                <td><img src="3D-model-images/teri-expression3.png" width="1080" height="1080" loading="lazy" alt="prideful expression"></td>
+                                <td><img src="3D-model-images/teri-expression8.png" width="1080" height="1080" loading="lazy" alt="confident expression"></td>
+                                <td><img src="3D-model-images/teri-expression9.png" width="1080" height="1080" loading="lazy" alt="shocked expression"></td>
+                            </tr>
+                            </table>
+                            <div class="model-text">
+                                <p>Teri is not an iguana. He's an extinct reptile from the Triassic
+                                called a <a href="https://en.wikipedia.org/wiki/Longisquama">Longisquama</a>.</p>
+                                <br>
+                                <ul>
+                                    <li>
+                                        Inspired by retro comic books, I shaded
+                                        Teri with a main shadow, hatching, and stippled scale details. This stylized look
+                                        is achieved by seperating multi-colored lighting into red, blue, and green channels. Red light casts
+                                        the main shadow, green light creates the hatching, and blue light stipples the scale details.
+                                    </li>
+                                    <li>
+                                        Teri's facial features are seperate from his head topology. His eyes, mouth, and teeth can all deform 
+                                        on their own. This allows for him to be much more expressive without breaking his topology. 
+                                        This is a loose implementation of <a href="https://graphics.pixar.com/library/DFF/paper.pdf">this paper from Pixar</a>.
+                                    </li>
+                                    <li>
+                                        To get a 2D ink look, I used deformable curves for Teri's eyebrows and mouth. The eyebrow curves are totally
+                                        seperate from the mesh, while the mouth curve is shrinkwrapped on. Each curve has multiple control points to 
+                                        allow for twisty, cartoonish lines.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <section class="project" id="whale-shark">
+                <h4>Whale Shark</h4>
+                <h5>My first computer science project :)</h5>
+                <div class="shark-mover">
+                    <div><img src="whale-shark-images/WSS1.png"></div>
+                    <div><img src="whale-shark-images/WSS2.png"></div>
+                    <div><img src="whale-shark-images/WSS3.png"></div>
+                    <div><img src="whale-shark-images/WSS4.png"></div>
+                    <div><img src="whale-shark-images/WSS5.png"></div>
+                    <div><img src="whale-shark-images/WSS6.png"></div>
+                    <div><img src="whale-shark-images/WSS7.png"></div>
+                    <div><img src="whale-shark-images/WSS8.png"></div>
+                    <div><img src="whale-shark-images/WSS9.png"></div>
+                    <div><img src="whale-shark-images/WSS10.png"></div>
+                    <div><img src="whale-shark-images/WSS11.png"></div>
+                    <div><img src="whale-shark-images/WSS12.png"></div>
+                    <div><img src="whale-shark-images/WSS13.png"></div>
+                    <div><img src="whale-shark-images/WSS14.png"></div>
+                    <div><img src="whale-shark-images/WSS15.png"></div>
+                    <div><img src="whale-shark-images/WSS16.png"></div>
+                    <div><img src="whale-shark-images/WSS17.png"></div>
+                    <div><img src="whale-shark-images/WSS18.png"></div>
+                    <div><img src="whale-shark-images/WSS19.png"></div>
+                    <div><img src="whale-shark-images/WSS20.png"></div>
+                    <div><img src="whale-shark-images/WSS21.png"></div>
+                    <div><img src="whale-shark-images/WSS22.png"></div>
+                    <div><img src="whale-shark-images/WSS23.png"></div>
+                    <div><img src="whale-shark-images/WSS24.png"></div>
+                    <div><img src="whale-shark-images/WSS25.png"></div>
+                    <div><img src="whale-shark-images/WSS26.png"></div>
+                    <div><img src="whale-shark-images/WSS27.png"></div>
+                    <div><img src="whale-shark-images/WSS28.png"></div>
+                    <div><img src="whale-shark-images/WSS29.png"></div>
+                    <div><img src="whale-shark-images/WSS30.png"></div>
+                    <div><img src="whale-shark-images/WSS31.png"></div>
+                    <div><img src="whale-shark-images/WSS32.png"></div>
+                    <div><img src="whale-shark-images/WSS33.png"></div>
+                    <div><img src="whale-shark-images/WSS34.png"></div>
+                    <div><img src="whale-shark-images/WSS35.png"></div>
+                    <div><img src="whale-shark-images/WSS36.png"></div>
+                    <div><img src="whale-shark-images/WSS37.png"></div>
+                    <div><img src="whale-shark-images/WSS38.png"></div>
+                    <div><img src="whale-shark-images/WSS39.png"></div>
+                    <div><img src="whale-shark-images/WSS40.png"></div>
+                    <div><img src="whale-shark-images/WSS41.png"></div>
+                </div>
+                <script src="shark-mover.js"></script>
+            </section>
+            </div>
+        </div>
+    </body>
+</html>

@@ -5,11 +5,13 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lexend:wght@100..900&family=Unica+One&display=swap" rel="stylesheet">
         <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Juliana Escuti</title>
         <link rel="stylesheet" href="style.css">
         <link rel="icon" href="https://em-content.zobj.net/source/apple/51/tropical-fish_1f420.png">
     </head>
-    <body>
+    <!--ontouchstart lets iPhones show the hover notes on tap-->
+    <body ontouchstart="">
         <!--Interactive sticky header-->
         <nav>
             <div class="nav_content">
@@ -18,7 +20,7 @@
                 </div>
                 <ul class="nav_links">
                     <li><a href="#intro">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="projects.html">Projects</a></li>
                     <li><a href="art.html" >Portfolio</a></li>
                     <li><a href="#contact-card">Contact</a></li>
                 </ul>
@@ -27,327 +29,117 @@
 
         <!--Cool splash page... haha get it???-->
         <div id="home">
-            <h2 class="image_overlay_text1">Hi, I'm Juliana!</h2>
-            <h2 class="image_overlay_text2">Let's dive in!</h2>
+            <video class="home-water" src="water-header.mp4" poster="water-header-poster.webp" autoplay muted loop playsinline disablepictureinpicture aria-hidden="true"></video>
+            <div class="home-content">
+                <div class="home-text">
+                    <h2 class="image_overlay_text2">Juliana Escuti</h2>
+                    <h2 class="image_overlay_text1">Researcher @ NIST, UTA @ Brown University</h2>
+                </div>
+                <img class="pfp" src="pfp.jpg" alt="Juliana Escuti">
+            </div>
         </div>
 
         <!--Short about me intro-->
         <div class="intro-block">
             <div id="intro">
-                <h3>Programmer. Artist. Educator.</h3>
+                <h3>About Me</h3>
                 <br>
-                <body>Also a swim instructor, but computers don't mix too well with water!
-                    As a teaching assistant for Andy Van Dam's intro computer science class, CS15, I teach 
-                    programming to students who are new to coding. Like 
-                    swimming, your first experience with coding can be terrifying or awesome, depending on how
-                    you're taught. Even the most advanced programmer remembers the first project that got them excited about coding.
-                    For me, it was coding the very same interactive whale shark you see to the right of this page! 
-                    Even outside the classroom, I see every project as an 
-                    opprotunity to inspire. Whether I'm teaching or on a creative team,
-                    I aim to champion the fun, useful, and beautiful side of computer science. 
-                    <br>
-                    <br>
-                    <strong style="color: rgb(255, 238, 161); font-size: 18px;">Tip: Move your mouse and watch the whale shark swim!</strong>
+                <body>I am a formal methods researcher at NIST and an undergraduate teaching assistant at Brown.
+                    I TA for <a href="https://cs.brown.edu/courses/csci1515/spring-2026/">cs1515 (Applied Cryptography)</a>, 
+                    and in previous years I TA'd for 
+                    <a href="https://cs.brown.edu/courses/cs125/index.html">cs125 (Intro to Computer Animation)</a>
+                    and <a href="https://cs.brown.edu/courses/cs015/">cs15 (Introduction to Object Oriented Programming)</a>.
+                    I study computer science and visual arts at Brown. My interests include visualization, formal languages, 
+                    cybersecurity, and cryptography. Check out my <a href="projects.html">projects</a>! I have been the lead designer for two magazines
+                    (Cornerstone and the now defunct Carberry), and I also like to make experimental animations. You can see my
+                    visual art portfolio <a href="art.html">here</a>. When I'm not on the
+                    computer, I like to freedive, surf, bike, and skateboard! I also love to solo travel. I have been surfing on Australia's east coast,
+                    abseiling in New Zealand, freediving in Fiji, and hiking at Uluru!
                 </body>
             </div>
-            <div class="shark">
-                <div class="shark-mover">
-                    <div><img src="whale-shark-images/WSS1.png"></div>
-                    <div><img src="whale-shark-images/WSS2.png"></div>
-                    <div><img src="whale-shark-images/WSS3.png"></div>
-                    <div><img src="whale-shark-images/WSS4.png"></div>
-                    <div><img src="whale-shark-images/WSS5.png"></div>
-                    <div><img src="whale-shark-images/WSS6.png"></div>
-                    <div><img src="whale-shark-images/WSS7.png"></div>
-                    <div><img src="whale-shark-images/WSS8.png"></div>
-                    <div><img src="whale-shark-images/WSS9.png"></div>
-                    <div><img src="whale-shark-images/WSS10.png"></div>
-                    <div><img src="whale-shark-images/WSS11.png"></div>
-                    <div><img src="whale-shark-images/WSS12.png"></div>
-                    <div><img src="whale-shark-images/WSS13.png"></div>
-                    <div><img src="whale-shark-images/WSS14.png"></div>
-                    <div><img src="whale-shark-images/WSS15.png"></div>
-                    <div><img src="whale-shark-images/WSS16.png"></div>
-                    <div><img src="whale-shark-images/WSS17.png"></div>
-                    <div><img src="whale-shark-images/WSS18.png"></div>
-                    <div><img src="whale-shark-images/WSS19.png"></div>
-                    <div><img src="whale-shark-images/WSS20.png"></div>
-                    <div><img src="whale-shark-images/WSS21.png"></div>
-                    <div><img src="whale-shark-images/WSS22.png"></div>
-                    <div><img src="whale-shark-images/WSS23.png"></div>
-                    <div><img src="whale-shark-images/WSS24.png"></div>
-                    <div><img src="whale-shark-images/WSS25.png"></div>
-                    <div><img src="whale-shark-images/WSS26.png"></div>
-                    <div><img src="whale-shark-images/WSS27.png"></div>
-                    <div><img src="whale-shark-images/WSS28.png"></div>
-                    <div><img src="whale-shark-images/WSS29.png"></div>
-                    <div><img src="whale-shark-images/WSS30.png"></div>
-                    <div><img src="whale-shark-images/WSS31.png"></div>
-                    <div><img src="whale-shark-images/WSS32.png"></div>
-                    <div><img src="whale-shark-images/WSS33.png"></div>
-                    <div><img src="whale-shark-images/WSS34.png"></div>
-                    <div><img src="whale-shark-images/WSS35.png"></div>
-                    <div><img src="whale-shark-images/WSS36.png"></div>
-                    <div><img src="whale-shark-images/WSS37.png"></div>
-                    <div><img src="whale-shark-images/WSS38.png"></div>
-                    <div><img src="whale-shark-images/WSS39.png"></div>
-                    <div><img src="whale-shark-images/WSS40.png"></div>
-                    <div><img src="whale-shark-images/WSS41.png"></div>
-                </div>
-                <script src="shark-mover.js"></script>
-            </div>
 
-            <br>
-            
-            <div class="skills-container">
-                
-                <div class="skills-slide">
-                    <img src="skills-banner.png" alt="Skills: Java, Python, JavaFX, Git, HTML, CSS, After Effects, Photoshop, Animate, Aero, Procreate">
-                    <img src="skills-banner.png" alt="Skills: Java, Python, JavaFX, Git, HTML, CSS, After Effects, Photoshop, Animate, Aero, Procreate">
-                </div>
-            </div>
-
-            <table class="people-ive-worked-with">
-                <tbody>
-                    <tr>
-                        <td><img src="kyron_medical.webp" alt="Brown Arts Institute Logo"></td>
-                        <td><img src="BrownCSLogo.png" alt="Brown Computer Science Logo"></td>
-                        <td><img src="BAI_web-digital_use-only_HZ-Rev Text.png" alt="Brown Arts Institute Logo"></td>
-                    </tr>
-                    <tr>
-                        <th style="color: rgb(255, 238, 161);">Intern- Digital Media</th>
-                        <th style="color: rgb(255, 238, 161);">Undergraduate Teaching Assistant</th>
-                        <th style="color: rgb(255, 238, 161);">Virtual Reality Developer</th>
-                    </tr>
-                    <tr>
-                        <td style="color: rgb(213, 232, 212);">March 2025 - Present </td>
-                        <td style="color: rgb(213, 232, 212);">May 2024 - December 2024</td>
-                        <td style="color: rgb(213, 232, 212);">September 2023 - May 2024</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-        
-        <!--Projects-->
-        <div id="projects">
-            <h3>Projects</h3>
-            <div class="featured-projects">
-                <h4>Kyron Medical</h4>
-                <h5>Using Artificial Intelligence for Good</h5>
-                <a href="https://www.kyronmedical.com">An Ad Campaign for an up-and-coming Brown startup. Click to learn more!</a>
-                <p><br></p>
-                <iframe width="1120" height="630" src="https://www.youtube.com/embed/dQAqF9pywP8?si=qVbSKOc4Pou2i7aX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                
-                <h4>Fragments in Process</h4>
-                <h5>An Immersive Virtual Reality Experience Centered Around the Ignite Series</h5>
-                <a href="https://sites.google.com/brown.edu/fragmentsinprocess/home">Presented by the Brown Arts Institute. Click to learn more!</a>
-                <div class="big-image">
-                    <img src="Lindemann/LindemannInterior.png" alt="Lindemann Interior" width=80%>
-                </div>
-                <table id="lindemann-gallery">
-                    <tbody>
-                        <tr>
-                            <td><img src="Lindemann/LindemannExterior.png" alt="Lindemann Exterior"></td>
-                            <td><img src="Lindemann/LindemannStairs.png" alt="Lindemann Stairs"></td>
-                        </tr>
-                    </tbody>
-                </table>
-                <p>I can't take credit for the Lindemann's architectural glory, but the lighting, materials, and rendering in these shots were all me. 
-                    As a creative designer on this project, my job was to elevate Brown University's <a href="https://arts.brown.edu/spaces/lindemann">Lindemann Performing Arts Center</a> into a surreal, liminal space
-                    that could be explored in VR. Turning the real world into the virtual world was not easy. Combining Blender and Unity workflows, I made every polygon count. To make the virtual Lindemann look like its real life
-                    counterpart, I created procedural shaders in Unity that both added to the space's aesthetic appeal and optimized for VR. 
-                </p>
-                <p id="lindemann-experiments-header">Thinking In VR</p>
-                <table class="experiments-table">
-                    <tbody>
-                        <tr>
-                            <td><iframe width="560" height="315" src="https://www.youtube.com/embed/Sn5AHOxa2Q8?si=4QSN0iNXnZDZxz_u&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="experiment-visual"></iframe></td>
-                            <td class="experiment-text"><h5>Particle Plants</h5>
-                                <p>The leaves and plants in this video are made using a Unity particle system, but believe it or not, 
-                                so are the sun rays! To mimic real-time raytracing, a rendering process that is pretty but not practical in VR, I 
-                                combined a particle system with layers of shaders. 
-                                </p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><iframe width="560" height="315" src="https://www.youtube.com/embed/rYpjGUl4oXs?si=nWrTiwmF7yaywfdw&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="experiment-visual"></iframe></td>
-                            <td class="experiment-text">
-                                <h5>Shader Sea</h5>
-                                <p>Telling the VR processing system to simulate every single drop of water in an ocean would quickly overwhelm it.
-                                    Convincing water is still possible. To trick a flat plane into looking like an ocean, I overlapped displacement maps and 
-                                    applied a highly specular and translucent material. 
-                                </p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td><img src="Lindemann/EdgeDetection.png" alt="Edge detection photo" width=560px class="experiment-visual"></td>
-                            <td class="experiment-text">
-                                <h5>Edge Detection Algorithm</h5>
-                                <p>Fragments in Process is a highly experimental endevour, so I wanted to experiment with 
-                                    non-photorealistic looks in VR. This shader, meant to mimic comic book inking, detects differences in an object's color
-                                    or topology, and if a large enough difference is noticed, it marks an outline.
-                                </p>
-                            </td>
-                        </tr>
-                        <tr>
-                            <td></td>
-                        </tr>
-                    </tbody>
-                </table>
-
-            </div>
-            <div class="character-animation">
-                <h4>Character Animation</h4>
-                <div class="container">
-                    <div class="image-container">
-                        <img src="Slider/clover.png" alt="dragon 3D model">
-                        <img src="Slider/cropped-josiah copy.png" alt="josiah drawing">
-                        <img src="Slider/cropped-Screenshot 2024-08-07 at 4.02.33 PM.png" alt="lizard 3D model">
-                        <img src="Slider/morgan-render.png" alt="human 3D model">
-                        <img src="Slider/cropped-Microraptor_ copy.PNG" alt="microraptor painting">
-                        <img src="Slider/Ref3 copy.PNG" alt="falcon 3D model">
-                        <img src="Slider/cropped-Screenshot 2024-08-07 at 3.32.31 PM.png" alt="wolf 3D model">
-                        <img src="Slider/cropped-whistle copy.png" alt="kenku 3D model">
-                        <img src="Slider/cropped-IMG_1310.jpg" alt="vulture 3D model">
+            <!--Photo collage. Each --tall number is how tall a photo is compared to the others in its column-->
+            <div class="collage">
+                <div class="collage-column">
+                    <div class="photo" style="--tall: 1.6" tabindex="0">
+                        <img src="about-photos/freediving.webp" alt="freediver swimming down a rope" style="object-position: 50% 0%">
+                        <div class="photo-note">
+                            <h5>Gordon's Bay, NSW</h5>
+                            <p>Getting my freediving certification!</p>
+                        </div>
                     </div>
-                    <div class="image-container">
-                        <img src="Slider/clover.png" alt="dragon 3D model">
-                        <img src="Slider/cropped-josiah copy.png" alt="josiah drawing">
-                        <img src="Slider/cropped-Screenshot 2024-08-07 at 4.02.33 PM.png" alt="lizard 3D model">
-                        <img src="Slider/morgan-render.png" alt="human 3D model">
-                        <img src="Slider/cropped-Microraptor_ copy.PNG" alt="microraptor painting">
-                        <img src="Slider/Ref3 copy.PNG" alt="falcon 3D model">
-                        <img src="Slider/cropped-Screenshot 2024-08-07 at 3.32.31 PM.png" alt="wolf 3D model">
-                        <img src="Slider/cropped-whistle copy.png" alt="kenku 3D model">
-                        <img src="Slider/cropped-IMG_1310.jpg" alt="vulture 3D model">
+                    <div class="photo" style="--tall: 0.75" tabindex="0">
+                        <img src="about-photos/coastline.webp" alt="view of a long beach from a cliffside path">
+                        <div class="photo-note">
+                            <h5>Byron Bay, NSW</h5>
+                            <p>Australia's easternmost point.</p>
+                        </div>
                     </div>
-                    
-                </div>
-
-                <div class="character-example">
-                    <h5>3D Rigged Character: Teri</h5>
-                    <div>
-                        <div class="renders">
-                            <img src="3D-model-images/teri-render1.png" alt="front facing render">
-                            <img src="3D-model-images/teri-render2.png" alt="3/4 facing render">
-                            <img src="3D-model-images/teri-render3.png" alt="side facing render">
-                            <img src="3D-model-images/teri-render4.png" alt="back facing render">
+                    <div class="photo" style="--tall: 1.33" tabindex="0">
+                        <img src="about-photos/uluru.webp" alt="me on a red dirt path in front of Uluru" style="object-position: 50% 90%">
+                        <div class="photo-note">
+                            <h5>Uluru</h5>
+                            <p>Me in front of Uluru!</p>
                         </div>
-                        <div class="wireframe">
-                            <img src="3D-model-images/teri-wireframe.png" alt="front facing wireframe">
-                            <img src="3D-model-images/teri-shading1.png" alt="3/4 facing wireframe">
-                            <img src="3D-model-images/teri-shading2.png" alt="side facing wireframe">
-                        </div>
-                        <div class="table-and-text">
-                            <table class="expression-table">
-                            <tr>
-                                <td><img src="3D-model-images/teri-expression1.png" alt="neutral expression"></td>
-                                <td><img src="3D-model-images/teri-expression2.png" alt="glad expression"></td>
-                                <td><img src="3D-model-images/teri-expression7.png" alt="cross expression"></td>
-                            </tr>
-                            <tr>
-                                <td><img src="3D-model-images/teri-expression4.png" alt="indignant expression"></td>
-                                <td><img src="3D-model-images/teri-expression5.png" alt="laughing expression"></td>
-                                <td><img src="3D-model-images/teri-expression6.png" alt="dissapointed expression"></td>
-                            </tr>
-                            <tr>
-                                <td><img src="3D-model-images/teri-expression3.png" alt="prideful expression"></td>
-                                <td><img src="3D-model-images/teri-expression8.png" alt="confident expression"></td>
-                                <td><img src="3D-model-images/teri-expression9.png" alt="shocked expression"></td>
-                            </tr>
-                            </table>
-                            <div class="model-text">
-                                <p>Teri is not an iguana. He's an extinct reptile from the Triassic
-                                called a <a href="https://en.wikipedia.org/wiki/Longisquama">Longisquama</a>.</p>
-                                <br>
-                                <ul>
-                                    <li>
-                                        Inspired by retro comic books, I shaded
-                                        Teri with a main shadow, hatching, and stippled scale details. This stylized look
-                                        is achieved by seperating multi-colored lighting into red, blue, and green channels. Red light casts
-                                        the main shadow, green light creates the hatching, and blue light stipples the scale details.
-                                    </li>
-                                    <li>
-                                        Teri's facial features are seperate from his head topology. His eyes, mouth, and teeth can all deform 
-                                        on their own. This allows for him to be much more expressive without breaking his topology. 
-                                        This is a loose implementation of <a href="https://graphics.pixar.com/library/DFF/paper.pdf">this paper from Pixar</a>.
-                                    </li>
-                                    <li>
-                                        To get a 2D ink look, I used deformable curves for Teri's eyebrows and mouth. The eyebrow curves are totally
-                                        seperate from the mesh, while the mouth curve is shrinkwrapped on. Each curve has multiple control points to 
-                                        allow for twisty, cartoonish lines.
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                        
                     </div>
                 </div>
-                <div class="character-example">
-                    <h5>3D Rigged Character: Morgan</h5>
-                    <div>
-                        <div class="renders">
-                            <img src="3D-model-images/render1.png" alt="front facing render">
-                            <img src="3D-model-images/render2.png" alt="3/4 facing render">
-                            <img src="3D-model-images/render4.png" alt="side facing render">
-                            <img src="3D-model-images/render3.png" alt="back facing render">
+                <div class="collage-column">
+                    <div class="photo" style="--tall: 0.75" tabindex="0">
+                        <img src="about-photos/forest.webp" alt="me looking up at the trees in a forest" style="object-position: 50% 45%">
+                        <div class="photo-note">
+                            <h5>Waitomo, New Zealand</h5>
+                            <p>Emerging into the North Island's rainforests after cave diving.</p>
                         </div>
-                        <div class="wireframe">
-                            <img src="3D-model-images/wireframe1.png" alt="front facing wireframe">
-                            <img src="3D-model-images/wireframe2.png" alt="3/4 facing wireframe">
-                            <img src="3D-model-images/wireframe3.png" alt="side facing wireframe">
+                    </div>
+                    <div class="photo" style="--tall: 1.33" tabindex="0">
+                        <img src="about-photos/sunset.webp" alt="watching the sunrise over the ocean" style="object-position: 50% 75%">
+                        <div class="photo-note">
+                            <h5>Wayalailai, Fiji</h5>
+                            <p>Waking up at 4am to see the sunrise from the peak of Wayalailai!</p>
                         </div>
-                        <div class="table-and-text">
-                            <table class="expression-table">
-                            <tr>
-                                <td><img src="3D-model-images/0001-0171.avi0172.png" alt="neutral expression"></td>
-                                <td><img src="3D-model-images/0001-0171.avi0173.png" alt="glad expression"></td>
-                                <td><img src="3D-model-images/0001-0171.avi0178.png" alt="cross expression"></td>
-                            </tr>
-                            <tr>
-                                <td><img src="3D-model-images/0001-0171.avi0190.png" alt="indignant expression"></td>
-                                <td><img src="3D-model-images/0001-0171.avi0185.png" alt="laughing expression"></td>
-                                <td><img src="3D-model-images/0001-0171.avi0197.png" alt="dissapointed expression"></td>
-                            </tr>
-                            <tr>
-                                <td><img src="3D-model-images/0001-0171.avi0188.png" alt="prideful expression"></td>
-                                <td><img src="3D-model-images/0001-0171.avi0183.png" alt="confident expression"></td>
-                                <td><img src="3D-model-images/0001-0171.avi0186.png" alt="shocked expression"></td>
-                            </tr>
-                            </table>
-                            <div class="model-text">
-                                <p>Morgan is my first fully first rigged and retopologized human model.</p>
-                                <ul>
-                                    <li>
-                                        I focused on functional retopology for this model. This mesh
-                                        is made entirely from quads, and the eyelashes,
-                                        eyebrows, and mouth are integrated into the topology. 
-                                    </li>
-                                    <li>
-                                        Morgan's shaders map data from a principled BSDF to a customizable
-                                        color ramp for a soft, cel-shaded look.  
-                                    </li>
-                                    <li>
-                                        Morgan's hair is styled into soft beach waves. It moves dynamically
-                                        with the rest of the mesh.
-                                    </li>
-                                </ul>
-                            </div>
+                    </div>
+                    <div class="photo" style="--tall: 0.75" tabindex="0">
+                        <img src="about-photos/lizard.webp" alt="lizard sitting in the sun" style="object-position: 50% 30%">
+                        <div class="photo-note">
+                            <h5>Byron Bay, NSW</h5>
+                            <p>A friend I made while hiking to the Byron Bay lighthouse.</p>
                         </div>
-                        
+                    </div>
+                    <div class="photo" style="--tall: 0.75" tabindex="0">
+                        <img src="about-photos/train.webp" alt="view of the ocean from a train">
+                        <div class="photo-note">
+                            <h5>Wellington, New Zealand</h5>
+                            <p>Traversing the North Island by train!</p>
+                        </div>
                     </div>
                 </div>
-
-                
-                
+                <div class="collage-column">
+                    <div class="photo" style="--tall: 1.33" tabindex="0">
+                        <img src="about-photos/rainbow.webp" alt="rainbow over a seaside town">
+                        <div class="photo-note">
+                            <h5>Gordon's Bay, NSW</h5>
+                            <p>A rainbow appeared on the day I got my freediving certification!</p>
+                        </div>
+                    </div>
+                    <div class="photo" style="--tall: 0.65" tabindex="0">
+                        <img src="about-photos/island.webp" alt="rocky green island seen from the water" style="object-position: 50% 35%">
+                        <div class="photo-note">
+                            <h5>Wayalailai, Fiji</h5>
+                            <p>The best place to go freediving in the whole world.</p>
+                        </div>
+                    </div>
+                    <div class="photo" style="--tall: 1.33" tabindex="0">
+                        <img src="about-photos/uluru-trees.webp" alt="bare trees in golden grass in front of Uluru" style="object-position: 50% 80%">
+                        <div class="photo-note">
+                            <h5>Uluru</h5>
+                            <p>Cool trees at Uluru.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div id="contact-card">
-            <div class="end-quote">
-                <h1>Where there's a whale, there's a way.</h1>
-                <h2>Let's get in touch!</h2>
-            </div>
             <div class="email-socials">
                 <div class="email-form">
                     <form
@@ -386,8 +178,9 @@
                 <a href="#home">Back to Top</a>
             </footer>
             <div class="footer-caustics">
-                <img src="caustics.gif" width="100%">
+                <video src="caustics-footer.mp4" poster="caustics-footer-poster.webp" preload="none" muted loop playsinline disablepictureinpicture aria-hidden="true"></video>
             </div>
         </div>
+        <script src="play-when-visible.js"></script>
     </body>
 </html>

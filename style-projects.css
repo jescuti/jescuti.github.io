@@ -1,0 +1,252 @@
+/*Styles for projects.html only. Loads after style.css.*/
+@media (prefers-reduced-motion: no-preference){
+    /*only after a click on the page; on page load it stopped links like projects.html#jdog from landing*/
+    html:focus-within{ scroll-behavior: smooth; }
+}
+.projects-page{
+    max-width: 1440px;
+    margin: auto;
+    padding: 110px 4% 5em 4%;
+    display: grid;
+    grid-template-columns: 210px minmax(0, 1fr);
+    gap: 4%;
+}
+
+/*Sidebar*/
+.project-sidebar{
+    position: sticky;
+    top: 110px;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    border-right: thick double rgb(103, 171, 159);
+    padding-right: 1em;
+    /*lets the browser track which project is on screen (see :target-current)*/
+    scroll-target-group: auto;
+}
+.project-sidebar h6{
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 20px;
+    color: rgb(255, 252, 242);
+    margin: 0.4em 0 0.2em 0;
+}
+.project-sidebar a + h6{
+    margin-top: 1.4em;
+}
+.project-sidebar a{
+    color: rgb(213, 232, 212);
+    padding: 7px 12px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+.project-sidebar a:hover{
+    color: rgb(9, 0, 28);
+    background-color: rgb(103, 171, 159);
+}
+/*Highlights the project on screen. Browsers that don't know this just skip it.*/
+.project-sidebar a:target-current{
+    color: rgb(9, 0, 28);
+    background-color: rgb(213, 232, 212);
+}
+
+/*Projects*/
+.project-content h3{
+    font-size: 50px;
+}
+.project + h3{
+    margin-top: 2em;
+}
+.project{
+    /*keeps the title clear of the sticky header*/
+    scroll-margin-top: 90px;
+    padding: 2em 0;
+}
+.project + .project{
+    border-top: thick double rgb(103, 171, 159);
+}
+.project h4{
+    font-size: 30px;
+}
+.project h5{
+    margin: 0.4em 0;
+}
+.project p{
+    margin: 1em 0;
+    line-height: 1.5;
+}
+
+/*Pictures made for a light background*/
+.figure-card{
+    background-color: rgb(255, 252, 242);
+    border-radius: 15px;
+    padding: 2em;
+    margin: 1.5em auto;
+    max-width: 760px;
+}
+.figure-card img{
+    display: block;
+    width: 100%;
+}
+.logo-card{
+    max-width: 340px;
+    padding: 1em;
+}
+
+/*Pictures side by side, with captions*/
+.figure-row{
+    display: flex;
+    gap: 1em;
+    margin-top: 1em;
+}
+.figure-row figure{
+    min-width: 0;
+}
+.figure-row img{
+    display: block;
+    width: 100%;
+    border-radius: 15px;
+}
+.figure-row figcaption{
+    margin-top: 0.5em;
+    font-size: 15px;
+    color: rgb(213, 232, 212);
+}
+
+/*Fragments in Process*/
+.project .big-image img, .project #lindemann-gallery{
+    width: 100%;
+}
+.experiments-table{
+    width: 100%;
+    border-spacing: 0 1.5em;
+}
+.experiments-table td:first-child{
+    width: 55%;
+}
+.project .experiment-visual{
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    padding: 0;
+}
+.experiment-text{
+    padding-left: 2em;
+}
+
+/*Character Animation*/
+.project .character-example{
+    margin-top: 1em;
+}
+.project .renders, .project .wireframe{
+    width: 100%;
+    display: flex;
+    margin-top: 1em;
+}
+.project .renders img, .project .wireframe img{
+    flex: 1;
+    min-width: 0;
+}
+.project .table-and-text{
+    display: flex;
+    gap: 2em;
+    align-items: center;
+    margin-top: 1em;
+}
+.project .expression-table{
+    display: table;
+    flex: 3;
+}
+.project .expression-table img{
+    display: block;
+    width: 100%;
+}
+.project .model-text{
+    flex: 2;
+    margin: 0;
+}
+
+/*Whale shark: its own tank, so it no longer borrows space from the text beside it*/
+.project .shark-mover{
+    position: relative;
+    z-index: 0;
+    /*58% for the shark's starting point to move in + 42% for the shark itself = the full width*/
+    width: 58%;
+    aspect-ratio: 7 / 4;
+}
+.project .shark-mover div{
+    top: 0;
+    width: calc(100% * 42 / 58);
+}
+.project .shark-mover img{
+    display: block;
+    width: 100%;
+}
+
+/*narrow windows: sidebar becomes a list on top*/
+@media (max-width: 800px){
+    .projects-page{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2em;
+    }
+    .project-sidebar{
+        position: static;
+        flex-flow: row wrap;
+        align-items: center;
+        border-right: none;
+    }
+    .project-sidebar h6{
+        width: 100%;
+    }
+    .project .table-and-text{
+        flex-direction: column;
+    }
+    .project .expression-table, .project .model-text{
+        width: 100%;
+    }
+}
+/*phones*/
+@media (max-width: 700px){
+    .projects-page{
+        padding-top: 125px;
+    }
+    .project{
+        scroll-margin-top: 105px;
+    }
+    .project-content h3{
+        font-size: 38px;
+    }
+    .image-container img, .image-container img:hover{
+        width: 85vw;
+    }
+    .figure-card{
+        padding: 1em;
+    }
+    /*pictures that sat side by side go one above the other*/
+    .figure-row{
+        display: block;
+    }
+    .figure-row figure{
+        margin-bottom: 1.2em;
+    }
+    .experiments-table, .experiments-table tbody, .experiments-table tr, .experiments-table td{
+        display: block;
+    }
+    .experiments-table td:first-child{
+        width: 100%;
+    }
+    .experiment-text{
+        padding: 0.5em 0 1.5em 0;
+    }
+    .project .renders{
+        flex-wrap: wrap;
+    }
+    .project .renders img{
+        flex: 1 1 50%;
+    }
+}
+/*lets a finger drag the whale shark sideways while still scrolling the page up and down*/
+#whale-shark{
+    touch-action: pan-y;
+}

@@ -7,6 +7,10 @@
 a{
     text-decoration: none;
 }
+/*keeps pictures in proportion when their size is given in the html*/
+img{
+    height: auto;
+}
 nav{
     position: fixed;
     left: 0;
@@ -57,41 +61,188 @@ nav .nav_links a:hover{
 #home{
     height: 100vh;
     width: 100%;
-    background-image: url(water-final-resized.gif);
-    background-size: cover;
-    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+.home-water{
+    position: absolute;
+    top: 0;
+    /*1px past each side so the fade doesn't leave a line at the edges*/
+    left: -1px;
+    width: calc(100% + 2px);
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    pointer-events: none;
+    /*fades the bottom edge into the page background*/
+    -webkit-mask-image: linear-gradient(to top, transparent, black 12%);
+    mask-image: linear-gradient(to top, transparent, black 12%);
+}
+/*name, roles and picture sit side by side over the water*/
+.home-content{
+    position: relative;
+    height: 100%;
+    /*name and titles take two thirds, the picture takes the right third*/
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 4%;
+    padding: 72px 6% 0 6%;
 }
 .image_overlay_text1{
     font-family: "Unica One", monospace;
-
-    position: absolute;
-    top: 40%;
-    left: 10%;
-    font-size: 60px;
-    color: rgb(63, 83, 125);
-    text-shadow: rgb(255, 238, 161) 0px 0px 3px;
+    font-size: clamp(22px, 3vw, 42px);
+    color: rgb(255, 238, 161);
+    text-shadow: rgb(63, 83, 125) 0px 0px 6px;
     -webkit-font-smoothing: antialiased;
 }
 .image_overlay_text2{
     font-family: "Unica One", monospace;
     font-weight: bold;
     color: rgb(255, 252, 242);
-
-    position: absolute;
-    top: 50%;
-    left: 15%;
-    font-size: 150px;
-    text-shadow: rgb(63, 83, 125) 0px 0px 3px;
+    /*the titles' size (see .image_overlay_text1) times 3.05, so the name is as wide as the titles.
+      if the titles text changes, adjust 3.05 to match*/
+    font-size: calc(clamp(22px, 3vw, 42px) * 3.05);
+    line-height: 1;
+    margin-bottom: 0.15em;
     -webkit-font-smoothing: antialiased;
+    width: fit-content;
+    /*first and last name always on one line*/
+    white-space: nowrap;
+
+    /*Name effect: three layers painted inside the letters, top to bottom:
+      1. a sun glint that sweeps across every 7 seconds
+      2. a mint wave (the "waterline") that slowly drifts sideways
+      3. cream above the waterline*/
+    background-image:
+        linear-gradient(100deg, transparent 40%, rgba(255, 238, 161, 0.9) 48%, white 50%, rgba(255, 238, 161, 0.9) 52%, transparent 60%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' preserveAspectRatio='none'%3E%3Cpath d='M0 66 Q60 58 120 66 T240 66 V120 H0Z' fill='rgb(213,232,212)'/%3E%3C/svg%3E"),
+        linear-gradient(rgb(255, 252, 242), rgb(255, 252, 242));
+    background-size: 250% 100%, 240px 100%, 100% 100%;
+    background-repeat: no-repeat, repeat-x, no-repeat;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    /*thin navy glow (a text-shadow would show through the see-through letters)*/
+    filter: drop-shadow(0 0 2px rgb(63, 83, 125));
+    animation: name-glint 7s ease-in-out infinite, name-wave-drift 6s linear infinite;
 }
-.intro-block{
+/*how far the wave has drifted; animated by name-wave-drift*/
+@property --wave-x{
+    syntax: '<length>';
+    inherits: false;
+    initial-value: 0px;
+}
+@keyframes name-glint{
+    0%, 35%{ background-position: 100% 0, var(--wave-x) 0, 0 0; }
+    100%{ background-position: 0% 0, var(--wave-x) 0, 0 0; }
+}
+@keyframes name-wave-drift{
+    to{ --wave-x: 240px; }
+}
+@media (prefers-reduced-motion: reduce){
+    .image_overlay_text2{ animation: none; }
+}
+.pfp {
+    /*fills its third, but never taller than most of the screen*/
+    justify-self: center;
     width: 100%;
+    max-width: 65vh;
+    aspect-ratio: 1;
+    object-fit: cover;
+    /*centers the crop on the face*/
+    object-position: 36% 40%;
+    border-radius: 20%;
+    /*gradient border: the gradient paints behind a see-through border*/
+    border: 6px solid transparent;
+    background: linear-gradient(rgb(213, 232, 212), rgb(103, 171, 159)) border-box;
+    filter: drop-shadow(8px 8px 10px rgb(255, 238, 161));
+}
+/*narrow screens: picture above the text*/
+@media (max-width: 700px){
+    .home-content{
+        grid-template-columns: 1fr;
+        align-content: center;
+        text-align: center;
+        gap: 1.5em;
+    }
+    .pfp{
+        grid-row: 1;
+        width: 60%;
+    }
+    .image_overlay_text2{
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+/*About Me text on the left, photo collage on the right*/
+.intro-block{
+    max-width: 1440px;
+    margin: auto;
+    padding: 3em 4%;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 4%;
 }
 #intro{
-    float: left;
-    width: 50%;
-    padding: 80px;
-    transition: all 0.3s ease;
+    /*centers the text next to the collage*/
+    align-content: center;
+    line-height: 1.5;
+    /*keeps the section clear of the sticky header*/
+    scroll-margin-top: 90px;
+}
+.collage{
+    height: 780px;
+    display: flex;
+    gap: 14px;
+}
+.collage-column{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.photo{
+    flex: var(--tall);
+    position: relative;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 0.7rem;
+}
+.photo img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.3s ease-in-out;
+}
+/*note that fades in on hover, like the portfolio page*/
+.photo-note{
+    position: absolute;
+    inset: 0;
+    padding: 1em;
+    background: rgb(103, 171, 159, 0.5);
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+}
+.photo:hover .photo-note, .photo:focus .photo-note{
+    opacity: 1;
+}
+.photo:hover img, .photo:focus img{
+    filter: blur(1px) brightness(75%);
+}
+.photo-note h5{
+    color: rgb(255, 238, 161);
+}
+.photo-note p{
+    font-size: 15px;
+}
+/*narrow windows: collage goes under the text*/
+@media (max-width: 900px){
+    .intro-block{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2em;
+    }
 }
 .skills{
     padding-top: 2em;
@@ -386,11 +537,16 @@ div.shark-mover div{
     width: 100%;
     position:relative;
     z-index: -1;
+    overflow-x: clip;
 }
-.footer-caustics img{
-    width: 100%;
+.footer-caustics video{
+    left: -1px;
+    width: calc(100% + 2px);
     position: absolute;
     bottom: 0px;
+    /*fades the top edge into the page background*/
+    -webkit-mask-image: linear-gradient(to bottom, transparent, black 12%);
+    mask-image: linear-gradient(to bottom, transparent, black 12%);
 }
 footer{
     margin: 2em;
@@ -453,4 +609,103 @@ a:hover{
 
 li{
     margin: .75em;
+}
+
+/*---------- Small screens ----------*/
+/*tablets and phones: contact form on top, social icons in a row underneath*/
+@media (max-width: 900px){
+    .email-form{
+        display: block;
+        width: auto;
+        margin: 0;
+        padding: 2em 6%;
+        border-right: none;
+    }
+    .socials{
+        display: block;
+        top: 0;
+        margin: 0;
+    }
+    .socials ul{
+        display: flex;
+        justify-content: center;
+    }
+    .socials li{
+        margin: 0.5em;
+    }
+    .socials img, .socials img:hover{
+        width: 4em;
+    }
+}
+/*phones*/
+@media (max-width: 700px){
+    /*header: name on top, links underneath*/
+    nav .nav_content{
+        flex-direction: column;
+        gap: 14px;
+    }
+    nav .nav_content .logo a{
+        padding-left: 0;
+        font-size: 30px;
+    }
+    nav .nav_links{
+        margin-bottom: 8px;
+    }
+    nav .nav_links li{
+        margin: 0 3px;
+    }
+    nav .nav_links a{
+        font-size: 14px;
+        padding: 8px 10px;
+    }
+
+    #home{
+        /*svh leaves out the phone browser's own toolbar*/
+        height: 100svh;
+    }
+    .home-content{
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: 100px;
+    }
+    /*sized so the titles, and the name above them, just fill the screen's width*/
+    .image_overlay_text1{
+        font-size: 4.7vw;
+        white-space: nowrap;
+    }
+    .image_overlay_text2{
+        font-size: calc(4.7vw * 3.05);
+    }
+
+    #intro, #contact-card{
+        scroll-margin-top: 120px;
+    }
+    /*collage in two columns*/
+    .collage{
+        display: block;
+        height: auto;
+        columns: 2;
+        column-gap: 10px;
+    }
+    .collage-column{
+        display: contents;
+    }
+    .photo{
+        aspect-ratio: 1 / var(--tall);
+        margin-bottom: 10px;
+        break-inside: avoid;
+    }
+    .photo-note{
+        padding: 0.7em;
+    }
+    .photo-note p{
+        font-size: 14px;
+    }
+
+    /*iPhones zoom in on form fields with text smaller than 16px*/
+    .email-form input, .email-form textarea{
+        font-size: 16px;
+    }
+    footer p{
+        font-size: 20px;
+    }
 }
